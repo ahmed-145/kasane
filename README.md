@@ -4,7 +4,7 @@
 
 [![Deploy](https://img.shields.io/badge/Deployed-Vercel-black?logo=vercel&logoColor=white)](https://kasane-ai.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)](https://nextjs.org)
-[![License](https://img.shields.io/badge/license-MIT-C4A882)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-C4A882)](LICENSE)
 [![Palettes](https://img.shields.io/badge/palettes-100-8B5E3C)](https://kasane-ai.vercel.app)
 
 [kasane-ai.vercel.app](https://kasane-ai.vercel.app) · [GitHub](https://github.com/ahmed-145/kasane)
@@ -196,4 +196,4 @@ PRs and issues are welcome. If you want to add palettes, follow the schema in `d
 
 ## License
 
-MIT
+AGPL-3.0 — see [LICENSE](LICENSE).
