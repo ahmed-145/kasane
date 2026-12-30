@@ -1,5 +1,6 @@
 'use client';
 
+import PaletteContrast from '@/components/PaletteContrast';
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/navigation';
@@ -185,6 +186,7 @@ export default function AIBar({ fillQuery }: { compact?: boolean; fillQuery?: st
                         <p className="desc-text text-sm mt-1.5" style={{ color: 'var(--text-secondary)' }}>
                           {result.match_reason}
                         </p>
+                        <PaletteContrast colors={p.colors} />
                       </div>
                     </div>
                     {/* Story Card button */}

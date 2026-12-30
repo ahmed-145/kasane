@@ -1,5 +1,6 @@
 'use client';
 
+import PaletteContrast from '@/components/PaletteContrast';
 import { useState, useRef, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import NavBar from '@/components/NavBar';
@@ -154,6 +155,7 @@ export default function ScannerPage() {
                 <BulkCopyButton text={hexList} label="Copy All HEX" />
               </div>
 
+              <PaletteContrast colors={colors} />
               {/* Big swatch preview */}
               <div className="flex rounded overflow-hidden mb-6" style={{ height: '80px', border: '1px solid var(--border)' }}>
                 {colors.map((c, i) => (

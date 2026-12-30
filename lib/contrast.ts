@@ -26,11 +26,13 @@ export interface ContrastResult {
   grade: 'great' | 'ok' | 'fail';
 }
 
+export const AA_NORMAL = 4.5;
+
 export function checkContrast(foreground: string, background: string): ContrastResult {
   const ratio = getContrastRatio(foreground, background);
   return {
     ratio: Math.round(ratio * 100) / 100,
-    aaSmall: ratio >= 4.5,
+    aaSmall: ratio >= AA_NORMAL,
     aaLarge: ratio >= 3,
     aaaSmall: ratio >= 7,
     aaaLarge: ratio >= 4.5,
